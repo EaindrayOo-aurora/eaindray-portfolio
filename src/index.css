@@ -1,0 +1,72 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+:root {
+  font-family: 'DM Sans', sans-serif;
+  color: #2b1728;
+  background: #fff8fb;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  /* Main colour palette */
+  --pink: #ed65a5;
+  --pink-bright: #fa83b9;
+  --pink-dark: #c94383;
+  --pink-light: #ffe4ef;
+  --blush: #fff1f6;
+  --cream: #fffaf7;
+  --plum: #2b1728;
+  --plum-soft: #493044;
+  --text: #382638;
+  --muted: #907b8c;
+  --border: #f1dce7;
+  --white: #ffffff;
+
+  /* Gradients */
+  --gradient-main: linear-gradient(135deg, #ed65a5, #f7a5c8);
+  --gradient-soft: linear-gradient(135deg, #fff0f6, #fce5f0);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  background: var(--cream);
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+::selection {
+  background: #f8b8d3;
+  color: var(--plum);
+}
