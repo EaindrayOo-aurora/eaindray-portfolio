@@ -203,7 +203,7 @@ const projects = [
     description:
       "A frontend project centred on an engaging interface and an enjoyable user experience.",
     technologies: ["HTML", "CSS", "JavaScript"],
-    link: "https://github.com/EaindrayOo-aurora",
+    link: "https://github.com/EaindrayOo-aurora/Pin-Your-Paradise.git",
     accent: "project-lavender",
     icon: <FaMapMarkerAlt />,
   },
